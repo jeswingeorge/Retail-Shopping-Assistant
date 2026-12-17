@@ -2,7 +2,9 @@
 .env
 .streamlit/secrets.toml
 data/raw/*
+data/processed/*
 !data/raw/.gitkeep
+!data/processed/.gitkeep
 chroma_db/
 __pycache__/
 .ipynb_checkpoints/
