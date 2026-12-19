@@ -41,6 +41,12 @@ Chunking: in stage 2, ask me whether descriptions are long enough to need it.
 Python, pandas, scikit-learn / rank-bm25, sentence-transformers, ChromaDB,
 Streamlit. LLM provider must be swappable (all calls go through src/llm.py).
 
+## Environment
+- Work is done on Linux Mint (bash). Give Linux commands, not Windows ones.
+- Use uv for the virtual environment and packages: `uv venv`,
+  `source .venv/bin/activate`, `uv pip install ...`. Do not use plain pip or conda.
+- Keep requirements.txt in sync after adding a package.
+
 ## Rules
 - Never assume column names. Inspect the file first.
 - API keys live in .env or Streamlit secrets. Never commit them.
