@@ -24,4 +24,6 @@ Developed on Linux Mint. Packages are managed with [uv](https://docs.astral.sh/u
     # run the app
     streamlit run app.py
 
-Put the downloaded CSV in data/raw/.
+Put the downloaded CSV in data/raw/ as dataset.csv, then build the processed file:
+
+    python src/data_prep.py    # writes data/processed/products.parquet
